@@ -1,0 +1,7 @@
+.{
+    .name = .esbuild,
+    .version = "0.1.0",
+    .fingerprint = 0xb2d6c6958f44fff6,
+    .minimum_zig_version = "0.17.1",
+    .paths = .{ "build.zig", "build.zig.zon", "src", "examples", "LICENSE", "README.md", "CHANGELOG.md" },
+}
