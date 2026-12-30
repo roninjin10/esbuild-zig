@@ -133,6 +133,7 @@ pub fn build(gpa: Allocator, io: Io, executable: Text, req: Request) !Result {
 test {
     _ = request;
     _ = response;
+    _ = @import("tests.zig");
 }
 
 const t = std.testing;

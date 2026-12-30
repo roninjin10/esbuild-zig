@@ -125,6 +125,12 @@ the stdin write and waiting for the process to exit.
 
 ## Verify your checkout
 
+The unit suite includes a temporary service that checks the entire request
+and sends back a reply larger than a pipe buffer. It also sends truncated
+and oversized output, reports errors and returns an incompatible version.
+These tests run offline on Linux and use `/bin/sh`, `/bin/chmod`, `dirname`,
+`cmp`, `cat` and GNU `head`. The temporary directory must allow execution.
+
 After the setup above, run
 
 ```bash
